@@ -1,6 +1,7 @@
 # My plans for Rakurri Brush Set V2.0
 
 **New Icons**
+
 Even though I liked having the simple low-contrast non-distracting icons, I find that the more brushes I make, the harder it gets to tell them apart from each other. In the new pack the icons will be more like Krita’s default brushes but keep the neutral background colour. I also wanted to try to make my brushes look fun and refreshing.
 
 Here is how they look so far!
@@ -37,13 +38,13 @@ Here is how they look so far!
 
 **Bottle** - Brushes to fill in areas with colour or quickly concept.
 
-***
-
 **Small icons on the icons**
+
 Icons will show what special properties the different brushes have. For instance, if the brush has tilt, or what kind of tip the “Digital Pen” brushes have. Like this:
 ![iconicons](https://krita-artists.org/uploads/default/original/2X/a/aaf551ced001397f0ff19f1b120e8fea82723079.png)
 
 **New Names**
+
 I want names that act more like Krita’s defaults. This way I can sort them better with the new icons and be more creative with the names! One of the new upcoming brushes names is named “Silkeslør”, but it is easy to see what kind of brush it is because of the new naming scheme and icons!
 
 **Naming scheme before:**
@@ -53,9 +54,10 @@ Rakurri Brush Silkeslør
 **Naming scheme after:**
 
 rwc) Silkeslør
+
 (rwc meaning Rakurri Watercoulour)
 
 **Vision**
 The vision for this pack is, and will probably always be brushes that I use, and that I feel allows me to draw in the styles I want to draw. And for that I have to draw a lot and make brushes as I go! Estimated release date for V2 is sometime 2021!
 
-Thank you all for the support! I get much joy from seeing people enjoying my brushes!
+**Thank you all for the support! I get much joy from seeing people enjoying my brushes!**
