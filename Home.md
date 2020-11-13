@@ -7,7 +7,7 @@ Here is how they look so far!
 
 ![Icons](https://krita-artists.org/uploads/default/optimized/2X/5/5456d3b08dc058fc5b31648075327ec6297e3d7e_2_245x400.png)
 
-Explanation of icons in order of appearance:
+**Explanation of icons in order of appearance:**
 
 **Pencil** - Brushes that are nice for sketching and general drawing.
 
