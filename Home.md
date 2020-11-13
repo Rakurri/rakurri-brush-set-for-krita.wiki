@@ -1,4 +1,4 @@
-**# My plans for Rakurri Brush Set V2.0**
+# My plans for Rakurri Brush Set V2.0
 
 **New Icons**
 Even though I liked having the simple low-contrast non-distracting icons, I find that the more brushes I make, the harder it gets to tell them apart from each other. In the new pack the icons will be more like Krita’s default brushes but keep the neutral background colour. I also wanted to try to make my brushes look fun and refreshing.
