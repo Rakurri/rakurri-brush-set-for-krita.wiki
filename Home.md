@@ -37,6 +37,8 @@ Here is how they look so far!
 
 **Bottle** - Brushes to fill in areas with colour or quickly concept.
 
+***
+
 **Small icons on the icons**
 Icons will show what special properties the different brushes have. For instance, if the brush has tilt, or what kind of tip the “Digital Pen” brushes have. Like this:
 ![iconicons](https://krita-artists.org/uploads/default/original/2X/a/aaf551ced001397f0ff19f1b120e8fea82723079.png)
@@ -44,11 +46,11 @@ Icons will show what special properties the different brushes have. For instance
 **New Names**
 I want names that act more like Krita’s defaults. This way I can sort them better with the new icons and be more creative with the names! One of the new upcoming brushes names is named “Silkeslør”, but it is easy to see what kind of brush it is because of the new naming scheme and icons!
 
-Naming scheme before (Though this probably would have had to have a more descriptive name):
+**Naming scheme before:**
 
 Rakurri Brush Silkeslør
 
-Naming scheme after:
+**Naming scheme after:**
 
 rwc) Silkeslør
 (rwc meaning Rakurri Watercoulour)
