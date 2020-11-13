@@ -4,9 +4,8 @@ My plans for Rakurri Brush Set V2.0
 Even though I liked having the simple low-contrast non-distracting icons, I find that the more brushes I make, the harder it gets to tell them apart from each other. In the new pack the icons will be more like Krita’s default brushes but keep the neutral background colour. I also wanted to try to make my brushes look fun and refreshing.
 
 Here is how they look so far!
-image
-image
-268×437 41.5 KB
+
+![Icons](https://krita-artists.org/uploads/default/optimized/2X/5/5456d3b08dc058fc5b31648075327ec6297e3d7e_2_245x400.png)
 Explanation of icons in order of appearance:
 
 Pencil - Brushes that are nice for sketching and general drawing.
