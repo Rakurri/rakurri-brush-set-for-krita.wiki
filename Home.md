@@ -41,6 +41,7 @@ Here is how they look so far!
 **Small icons on the icons**
 
 Icons will show what special properties the different brushes have. For instance, if the brush has tilt, or what kind of tip the “Digital Pen” brushes have. Like this:
+
 ![iconicons](https://krita-artists.org/uploads/default/original/2X/a/aaf551ced001397f0ff19f1b120e8fea82723079.png)
 
 **New Names**
