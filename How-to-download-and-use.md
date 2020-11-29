@@ -17,6 +17,8 @@ Select the. bundle file and open them!
 Move “Rakurri_Brushset_V1.0” and “Rakurri_Brushset_V1.1” to Active Bundles! (And make sure Krita’s “Krita_4_Default_Resources” is also in the left pane!)
 Press “OK”!
 
+# Help
+
 **Tilt support/If brushes don't work as showcased in the video:**
 
 Most of my brushes are based on tilt support, because that is a feature I really enjoy using! The negative side of this, is that they won’t work well on some tablets and screen devices that does not support it! But there is a way to make them work! Here is a quick tutorial on how to convert the brushes to work decent without having tilt support:
