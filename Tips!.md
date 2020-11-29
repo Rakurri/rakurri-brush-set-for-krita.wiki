@@ -10,3 +10,5 @@ With this you can smudge with great performance, though beware that Krita will h
 **Squarebrush Gradient** - If you want to make a drop shadow or ambient occlusion without having to use a lasso and an airbrush, you can use this brush to achieve the effect quickly! Just point the hard edge side to the crease/start of shadow, and the soft side will act as a falloff!
 
 *Insert image here"
+
+**THIS PAGE IS WORK IN PROGRESS**
