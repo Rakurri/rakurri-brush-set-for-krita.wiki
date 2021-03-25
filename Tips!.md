@@ -13,4 +13,6 @@ With this you can smudge with great performance, though beware that Krita will h
 
 ***
 
+**Squarebrush Gradient** - How to change pixelbrush dither
+
 **THIS PAGE IS WORK IN PROGRESS**
