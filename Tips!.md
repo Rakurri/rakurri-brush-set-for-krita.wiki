@@ -1,12 +1,12 @@
 # Performance Tips
-**If a smudge brush is slow, you can try these options**
+**If a smudge brush is slow, you can try these options:**
 
-**Try using Instant Preview!**
+**Using Instant Preview!**
 You find the setting here: "View -> Instant Preview Mode"
 
 With this you can smudge with great performance, though beware that Krita will have to think for a bit after brush strokes, so it might slow down your performance otherwise. Remember to turn it off when you don't need it!
 
-**Try increasing the brush spacing!**
+**Increasing the brush spacing!**
 Currently some brushes are set to very low values for the best wuality for modern hardware, but increasing the value up might help a ton! 
 Higher number = better performance, but lower quality.
 
