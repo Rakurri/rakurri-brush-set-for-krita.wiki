@@ -12,7 +12,6 @@ With this you can smudge with great performance, though beware that Krita will h
 Currently some brushes are set to very low values for the best wuality for modern hardware, but increasing the value up might help a ton! 
 Higher number = better performance, but lower quality.
 
-> woah
 
 ***
 
