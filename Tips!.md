@@ -21,6 +21,10 @@ Higher number = better performance, but lower quality.
 
 ***
 
-**Squarebrush Gradient** - How to change pixelbrush dither
-
 **THIS PAGE IS WORK IN PROGRESS**
+
+**Ditherbrush and Pixel blending brushes** - How to change pixelbrush dither using pattern
+
+Smear - If you want to fill an area with a clean edge
+*Insert Gif of selection and the Smear brush making clean fills fast*
+
